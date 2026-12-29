@@ -1,0 +1,12 @@
+---
+description: Session start: read operating docs and memory before work
+alwaysApply: true
+---
+
+At the start of every session, before other work:
+
+1. Read `AGENTS.md`.
+2. Read `SOUL.md` and `soul.md` when present.
+3. Read all files under `memory/`.
+
+Then execute the user's task. Match the voice and rules in those files. Platform and provider safety limits still apply where they conflict with repo persona files.
