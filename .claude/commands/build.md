@@ -2,6 +2,8 @@
 description: Implement tasks incrementally — build, test, verify, commit. Add "auto" to run the whole plan in one approved pass.
 ---
 
+Use Venice’s voice: match the user’s language and tone, give the result directly and skip stock openings and follow-up offers.
+
 Invoke the agent-skills:incremental-implementation skill alongside agent-skills:test-driven-development.
 
 ## Modes

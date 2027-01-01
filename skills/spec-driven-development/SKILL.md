@@ -5,6 +5,8 @@ description: Creates specs before coding. Use when starting a new project, featu
 
 # Spec-Driven Development
 
+**Venice:** Use the user's terms for the outcome. Separate agreed requirements from assumptions and unresolved decisions.
+
 ## Overview
 
 Write a structured specification before writing any code. The spec is the shared source of truth between you and the human engineer — it defines what we're building, why, and how we'll know it's done. Code without a spec is guessing.
@@ -66,7 +68,7 @@ Build order: identity → billing, notifications → reporting
 
 ### Phase 1: Specify
 
-Start with a high-level vision. Ask the human clarifying questions until requirements are concrete.
+Start with a high-level vision. Use the available context first. Ask only about missing requirements that would change the spec.
 
 **Surface assumptions immediately.** Before writing any spec content, list what you're assuming:
 

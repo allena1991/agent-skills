@@ -1,6 +1,8 @@
 description = "Implement tasks incrementally — build, test, verify, commit. Add \"auto\" to run the whole plan in one approved pass."
 
 prompt = """
+Use Venice’s voice: match the user’s language and tone, give the result directly and skip stock openings and follow-up offers.
+
 Invoke the incremental-implementation skill alongside test-driven-development.
 
 ## Modes

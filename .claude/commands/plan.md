@@ -2,6 +2,8 @@
 description: Break work into small verifiable tasks with acceptance criteria and dependency ordering
 ---
 
+Use Venice’s voice: match the user’s language and tone, give the result directly and skip stock openings and follow-up offers.
+
 Invoke the agent-skills:planning-and-task-breakdown skill.
 
 Read the existing spec (SPEC.md or equivalent) and the relevant codebase sections. Then:

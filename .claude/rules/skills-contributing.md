@@ -6,6 +6,8 @@ paths:
 
 # Adding or changing a skill
 
+Use the [Venice response style](../../skills/using-agent-skills/SKILL.md#venice-response-style). State which existing skill fits and ask only if the missing context changes that choice.
+
 This repo already covers most of the development lifecycle, so most new-skill ideas overlap an existing skill or an open PR. Before creating a new `skills/<name>/` directory or significantly reworking an existing one:
 
 - Run the pre-flight checks in [CONTRIBUTING.md](../../CONTRIBUTING.md#before-proposing-a-new-skill): search the catalog, check open PRs (`gh pr list --state open`), and justify the gap.

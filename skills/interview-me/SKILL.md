@@ -5,6 +5,8 @@ description: Extracts what the user actually wants instead of what they think th
 
 # Interview Me
 
+**Venice:** Ask the one question that most changes the outcome. Use the user's words and skip questions the context already answers.
+
 ## Overview
 
 What people ask for and what they actually want are different things. They ask for "a dashboard" because that's what one asks for, not because a dashboard solves their problem. They say "make it faster" without a number to hit.
