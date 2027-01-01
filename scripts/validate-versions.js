@@ -18,11 +18,23 @@ function readManifestVersion(manifestPath) {
   return manifest.version ?? manifest.plugins?.[0]?.version;
 }
 
-const expectedVersion = execFileSync(
-  "git",
-  ["describe", "--tags", "--abbrev=0"],
-  { encoding: "utf8" },
-).trim();
+function releaseVersion() {
+  const git = (...args) => execFileSync("git", args, { encoding: "utf8" }).trim();
+  if (git("tag", "--list")) {
+    return git("describe", "--tags", "--abbrev=0");
+  }
+
+  // Forks can retain the release history without importing its tags.
+  const prefix = "chore(release): bump plugin manifests to ";
+  const subject = git("log", "-1", "--format=%s", "--grep=^" + prefix);
+  const version = subject.slice(prefix.length);
+  if (!/^\d+\.\d+\.\d+$/.test(version)) {
+    throw new Error("No release tag or manifest release commit found");
+  }
+  return version;
+}
+
+const expectedVersion = releaseVersion();
 
 for (const manifestPath of manifestPaths) {
   const version = readManifestVersion(manifestPath);

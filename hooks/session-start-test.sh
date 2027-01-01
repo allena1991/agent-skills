@@ -20,26 +20,22 @@ const fs = require('fs');
 const payload = JSON.parse(fs.readFileSync(process.env.PAYLOAD_PATH, 'utf8'));
 const hasJq = process.env.HAS_JQ === '1';
 
-if (hasJq) {
-  if (payload.priority !== 'IMPORTANT') {
-    throw new Error(`expected IMPORTANT priority, got ${payload.priority}`);
-  }
+const { hookEventName, additionalContext } = payload.hookSpecificOutput;
+if (hookEventName !== 'SessionStart') {
+  throw new Error(`expected SessionStart, got ${hookEventName}`);
+}
 
-  if (!payload.message.includes('agent-skills loaded.')) {
+if (hasJq) {
+  if (!additionalContext.startsWith('agent-skills loaded.')) {
     throw new Error('message is missing startup preface');
   }
 
-  if (!payload.message.includes('# Using Agent Skills')) {
-    throw new Error('message is missing using-agent-skills content');
+  const skill = fs.readFileSync('skills/using-agent-skills/SKILL.md', 'utf8').trimEnd();
+  if (!additionalContext.includes(skill) || !additionalContext.includes('You are Venice.')) {
+    throw new Error('message is missing the Venice meta-skill');
   }
-} else {
-  if (payload.priority !== 'INFO') {
-    throw new Error(`expected INFO priority when jq is missing, got ${payload.priority}`);
-  }
-
-  if (!payload.message.includes('jq is required')) {
-    throw new Error('message is missing jq fallback guidance');
-  }
+} else if (!additionalContext.includes('jq is required')) {
+  throw new Error('message is missing jq fallback guidance');
 }
 
 console.log('session-start JSON payload OK');

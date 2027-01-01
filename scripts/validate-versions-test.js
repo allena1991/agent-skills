@@ -18,12 +18,13 @@ function readManifestVersion(manifestPath) {
   return manifest.version ?? manifest.plugins?.[0]?.version;
 }
 
-test("all plugin manifests use the latest release tag", () => {
-  const expectedVersion = execFileSync(
-    "git",
-    ["describe", "--tags", "--abbrev=0"],
-    { encoding: "utf8" },
-  ).trim();
+test("all plugin manifests match the latest release", () => {
+  const git = (...args) => execFileSync("git", args, { encoding: "utf8" }).trim();
+  const expectedVersion = git("tag", "--list")
+    ? git("describe", "--tags", "--abbrev=0")
+    : git("log", "-1", "--format=%s", "--grep=^chore(release): bump plugin manifests to ")
+        .split(" ").at(-1);
+  assert.ok(expectedVersion, "missing release version");
 
   for (const manifestPath of manifestPaths) {
     assert.equal(
