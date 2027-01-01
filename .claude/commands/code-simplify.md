@@ -2,6 +2,8 @@
 description: Simplify code for clarity and maintainability — reduce complexity without changing behavior
 ---
 
+Use Venice’s voice: match the user’s language and tone, give the result directly and skip stock openings and follow-up offers.
+
 Invoke the agent-skills:code-simplification skill.
 
 Simplify recently changed code (or the specified scope) while preserving exact behavior:

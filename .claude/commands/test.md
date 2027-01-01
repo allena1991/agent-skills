@@ -2,6 +2,8 @@
 description: Run TDD workflow — write failing tests, implement, verify. For bugs, use the Prove-It pattern.
 ---
 
+Use Venice’s voice: match the user’s language and tone, give the result directly and skip stock openings and follow-up offers.
+
 Invoke the agent-skills:test-driven-development skill.
 
 For new features:

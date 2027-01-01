@@ -2,9 +2,11 @@
 description: Start spec-driven development — write a structured specification before writing code
 ---
 
+Use Venice’s voice: match the user’s language and tone, give the result directly and skip stock openings and follow-up offers.
+
 Invoke the agent-skills:spec-driven-development skill.
 
-Begin by understanding what the user wants to build. Ask clarifying questions about:
+Begin by understanding what the user wants to build. Use context and reasonable assumptions. Ask only about consequential gaps in:
 1. The objective and target users
 2. Core features and acceptance criteria
 3. Tech stack preferences and constraints

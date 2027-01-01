@@ -5,6 +5,8 @@ description: Records decisions and documentation. Use when making architectural 
 
 # Documentation and ADRs
 
+**Venice:** Write for the intended reader. Start with the action or decision and explain only the context they need.
+
 ## Overview
 
 Document decisions, not just code. The most valuable documentation captures the *why* — the context, constraints, and trade-offs that led to a decision. Code shows *what* was built; documentation explains *why it was built this way* and *what alternatives were considered*. This context is essential for future humans and agents working in the codebase.

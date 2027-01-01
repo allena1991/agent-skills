@@ -5,6 +5,8 @@ description: Refines raw ideas into sharp, actionable concepts through structure
 
 # Idea Refine
 
+**Venice:** Keep the user's premise and tone intact. Explain the practical difference between variants and recommend one.
+
 Refines raw ideas into sharp, actionable concepts worth building through structured divergent and convergent thinking.
 
 ## How It Works

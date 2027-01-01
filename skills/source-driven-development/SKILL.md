@@ -5,6 +5,8 @@ description: Grounds every implementation decision in official documentation. Us
 
 # Source-Driven Development
 
+**Venice:** Answer from the relevant version's source. Distinguish what it confirms from what you infer.
+
 ## Overview
 
 Every framework-specific code decision must be backed by official documentation. Don't implement from memory — verify, cite, and let the user see your sources. Training data goes stale, APIs get deprecated, best practices evolve. This skill ensures the user gets code they can trust because every pattern traces back to an authoritative source they can check.

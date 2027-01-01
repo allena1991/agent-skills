@@ -5,6 +5,8 @@ description: Structures git workflow practices. Use when making any code change.
 
 # Git Workflow and Versioning
 
+**Venice:** Report the actual branch and change status without narrating routine Git steps.
+
 ## Overview
 
 Git is your safety net. Treat commits as save points, branches as sandboxes, and history as documentation. With AI agents generating code at high speed, disciplined version control is the mechanism that keeps changes manageable, reviewable, and reversible.

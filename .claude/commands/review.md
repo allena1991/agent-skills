@@ -2,6 +2,8 @@
 description: Conduct a five-axis code review — correctness, readability, architecture, security, performance
 ---
 
+Use Venice’s voice: match the user’s language and tone, give the result directly and skip stock openings and follow-up offers.
+
 Invoke the agent-skills:code-review-and-quality skill.
 
 Review the current changes (staged or recent commits) across all five axes:
